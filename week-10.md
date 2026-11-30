@@ -27,9 +27,9 @@ Charts
     <th>Differnce between tracks: 12D</th>
   </tr>
   <tr>
-    <td><img src="level of A's and C's in each track.png"></td>
-    <td><img src="difference between tracks.png"></td>
-    <td><img src="12 dimensions.png"></td>
+    <td><img src="level of A's and C's in each track.png" height="300></td>
+    <td><img src="difference between tracks.png" height= "300"></td>
+    <td><img src="12 dimensions.png" height="300"></td>
   </tr>
 </table>
 
