@@ -143,4 +143,18 @@ Chorus
   </tr>
 </table>
 
+<ins>MFCC Analysis</ins>
+MFCCs are used to tell instruments, artists or genres apart by determining which instrument is and voices are present and how they blend. So each track has a range of 20 MFCC values per moment, and the histogram charts it out as a visual representatio, giving us an insight to how often each value comes up in the track.
+
+MFCC 0 shows the biggest differences. This first coefficient also picks up overall energy, so it shows how much the sound changes over a track:
+- Bridge: a tall, narrow hump. The sound stays steady.
+- Verse: about twice as wide, with extra values on the quieter side, which points to more variation and pauses between lines.
+- Chorus: mostly a tight hump, plus a long thin tail of very quiet values. Almost all of that tail comes from the last few seconds, so it's the fade-out at the end.
+
+The Chorus's fade-out also leaves small stray tails and bumps in MFCC 1–4.
+
+MFCC 5–19 look almost the same in all three tracks. They're bell-shaped, centred near zero, and overlap by about 80–90%. So the histograms can't tell the tracks apart by sound character. The one small exception is MFCC 14–15 in the Chorus, which have two humps, suggesting it switches between two slightly different sound textures.
+
+Overall, this is an expected result. MFCCs are good at telling different instruments, artists or genres apart, but these three tracks are all parts of the same song, with the same singer and the same band. So I expected their histograms to look very similar which they do. The differences that do show up mostly come from energy (steady Bridge, varied Verse, fading Chorus), which is better measured by the loudness feature. MFCC histograms are weaker at discriminating these tracks and would therefore benefit from using loudness when all the tracks are originate from the same song.
+
 [← Back to home](./)
