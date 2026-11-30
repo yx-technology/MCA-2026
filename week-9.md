@@ -98,7 +98,7 @@
 
 <ins>Histogram</ins>
 
-Verse
+###### Verse
 
 <table>
   <tr>
@@ -113,7 +113,7 @@ Verse
   </tr>
 </table>
 
-Bridge
+###### Bridge
 
 <table>
   <tr>
@@ -128,7 +128,7 @@ Bridge
   </tr>
 </table>
 
-Chorus
+###### Chorus
 
 <table>
   <tr>
