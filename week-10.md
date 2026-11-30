@@ -41,6 +41,9 @@ Charts
     <img src="Because I Love You (Yoo Jae-Ha) polyphonic transcription.png" height="300">
 </p>
 
-
+<ins>Analysis</ins>
+PLaying the polyphonic transcription midi in Musescore reminds me of abstract art, where the melody line is barely there and even the key is off, yet if played, it doest still resemble the original piece fo music. On the scoresheet, there are 3 main differences.
+1. Key signatures: The original score has 4 sharps (E major), whereas the midi score has 4 flats (A flat major).
+2. Chords: This song has many chord progressions, and some of them have up to 4 notes. 
 
 [← Back to home](./)
