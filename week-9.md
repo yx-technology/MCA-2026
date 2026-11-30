@@ -143,7 +143,7 @@ Chorus
   </tr>
 </table>
 
-<ins>MFCC Analysis</ins>
+<ins>MFCC Analysis</ins>  
 MFCCs are used to tell instruments, artists or genres apart by determining which instrument is and voices are present and how they blend. So each track has a range of 20 MFCC values per moment, and the histogram charts it out as a visual representatio, giving us an insight to how often each value comes up in the track.
 
 MFCC 0 shows the biggest differences. This first coefficient also picks up overall energy, so it shows how much the sound changes over a track:
