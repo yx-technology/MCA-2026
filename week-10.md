@@ -6,18 +6,11 @@
 
 Chroma features
 
-<table>
-  <tr>
-    <th>Track 7: Verse</th>
-    <th>Track 8: Bridge</th>
-    <th>Track 9: Chorus</th>
-  </tr>
-  <tr>
-    <td><img src="verse chroma features.png"></td>
-    <td><img src="bridge chroma features.png"></td>
-    <td><img src="chorus chroma features.png"></td>
-  </tr>
-</table>
+| Track name | |
+| ------------- | ------------- |
+| Verse | <img src="verse chroma features.png"> |
+| Bridge | <img src="bridge chroma features.png"> |
+| Chorus | <img src="chorus chroma features.png"> |
 
 Mean chroma features
 
