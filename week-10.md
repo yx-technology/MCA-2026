@@ -2,8 +2,6 @@
 
 #### Task 1:  
 
-<ins>Histogram</ins>
-
 Chroma features
 
 | Track name | |
