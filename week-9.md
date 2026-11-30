@@ -157,5 +157,6 @@ MFCC 5–19 look almost the same in all three tracks. They're bell-shaped, centr
 
 Overall, this is an expected result. MFCCs are good at telling different instruments, artists or genres apart, but these three tracks are all parts of the same song, with the same singer and the same band. So I expected their histograms to look very similar which they do. The differences that do show up mostly come from energy (steady Bridge, varied Verse, fading Chorus), which is better measured by the loudness feature. MFCC histograms are weaker at discriminating these tracks and would therefore benefit from using loudness when all the tracks are originate from the same song.
 
-_Source: Nair, P. (2018, July 27). The dummy’s guide to MFCC. Prathena. https://medium.com/prathena/the-dummys-guide-to-mfcc-aceab2450fd_
+###### _Source: Nair, P. (2018, July 27). The dummy’s guide to MFCC. Prathena. https://medium.com/prathena/the-dummys-guide-to-mfcc-aceab2450fd_
+
 [← Back to home](./)
