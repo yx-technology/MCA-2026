@@ -159,4 +159,7 @@ Overall, this is an expected result. MFCCs are good at telling different instrum
 
 ###### _Source: Nair, P. (2018, July 27). The dummy’s guide to MFCC. Prathena. https://medium.com/prathena/the-dummys-guide-to-mfcc-aceab2450fd_
 
+<ins>Reflection</ins>
+When generating the histogram, I noticed that my Chromogram generated for all the 3 audio recordings are only limited to the 
+
 [← Back to home](./)
