@@ -20,6 +20,20 @@ Mean chroma features
 | Bridge | <img src="bridge mean chroma features.png"> |
 | Chorus | <img src="chorus mean chroma features.png"> |
 
+Charts
+
+<table>
+  <tr>
+    <th>Level of A's and C's in each track</th>
+    <th>Difference between tracks: 2D</th>
+    <th>Differnce between tracks: 12D</th>
+  </tr>
+  <tr>
+    <td><img src="level of A's and C's in each track.png"></td>
+    <td><img src="difference between tracks.png"></td>
+    <td><img src="12 dimensions.png"></td>
+  </tr>
+</table>
 
 
 #### Task 2:  
