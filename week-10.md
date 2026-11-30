@@ -13,9 +13,9 @@ Chroma features
     <th>Track 9: Chorus</th>
   </tr>
   <tr>
-    <td><img src="verse chroma features.png" width="450" height="450"></td>
-    <td><img src="bridge chroma features.png" width="450" height="450"></td>
-    <td><img src="chorus chroma features.png" width="450" height="450"></td>
+    <td><img src="verse chroma features.png" width="320" height="320"></td>
+    <td><img src="bridge chroma features.png" width="320" height="320"></td>
+    <td><img src="chorus chroma features.png" width="320" height="320"></td>
   </tr>
 </table>
 
