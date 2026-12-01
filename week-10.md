@@ -48,7 +48,7 @@ Playing the polyphonic transcription midi in Musescore reminds me of abstract ar
    
 The lost information includes the title and accreditationss, the pedal markings, the closing ritardando and decrescendo, and the clear melody-over-accompaniment texture that makes the arrangement readable.
 
-<ins>Reflection</ins>
+<ins>Reflection</ins>  
 As I do the analysis, I am reminded of the best practices instilled in us when going through the analysis. For example, transposing the MIDI file from MusicXML. Such habits are impactful in the process of transcribing and maintaining the integrity of these digital copies of music which can therefore impact future users or researchers when looking at the information again. It is also important that as analysts, we know where to look for the most "accurate" information. Discussions in class highlight the debate around accuracy of music, however, there is definitely importance in structure when organising records. This is not about the origins of the item but rather one's understanding of the item. Further variables would then lie on the individual user's knowledge of music and even of structure to read the records before even being able to synthesise the information. Overall, I think this was very insightful and brought me back to my first day attending this course, and as a musician myself, I was greatly challenged to think beyond my perspective of how music can be used, stored, and understood. 
 
 [← Back to home](./)
